@@ -1,0 +1,37 @@
+{
+  "last_sync": "2025-12-27T17:58:27Z",
+  "files": {
+    "DECISIONS.md": "2025-12-27T09:11:43Z",
+    "STATUS.md": "2025-12-27T10:39:36Z",
+    "EVOLUTION.md": "2025-12-27T10:08:11Z",
+    "SELF_CHECK.md": "2025-12-27T10:09:31Z",
+    "UPGRADE_LOG.md": "2025-12-27T10:08:51Z",
+    "TASKS.md": "2025-12-27T10:10:16Z",
+    "README.md": "2025-12-27T09:11:51Z",
+    "ARCHITECTURE.md": "2025-12-27T09:11:45Z",
+    "CONTEXT.md": "2025-12-27T09:11:41Z",
+    "MEMORY.json": "2025-12-27T10:10:16Z",
+    "GOVERNANCE.md": "2025-12-27T10:00:11Z",
+    "GOALS.md": "2025-12-27T09:11:47Z",
+    "LOGS/activity.log": "2025-12-27T17:58:27Z"
+  },
+  "checksum": "files:13",
+  "last_updated": "2025-12-27T18:06:43.163374+00:00",
+  "file_count": 15,
+  "files_tracked": [
+    ".ai/README.md",
+    ".ai/STATUS.md (updated: Phase 5 stable baseline)",
+    ".ai/GOALS.md",
+    ".ai/ARCHITECTURE.md",
+    ".ai/DECISIONS.md",
+    ".ai/CONTEXT.md (updated: stability notice added)",
+    ".ai/TASKS.md",
+    ".ai/MEMORY.json (updated: Phase 5 finalization)",
+    ".ai/INDEX.json (this file)",
+    ".ai/LOGS/activity.log",
+    ".ai/GOVERNANCE.md",
+    ".ai/EVOLUTION.md",
+    ".ai/SELF_CHECK.md",
+    ".ai/UPGRADE_LOG.md (updated: Phase 5 finalization entry)"
+  ]
+}

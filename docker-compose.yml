@@ -1,0 +1,56 @@
+# Jasper CLI Coder - Docker Compose Configuration
+# Run the memory-first AI coding assistant in a container
+
+version: '3.8'
+
+services:
+  jasper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: jasper-cli:latest
+    container_name: jasper-cli
+    
+    # Mount the current directory as workspace
+    # This ensures .ai/ folder persists on host
+    volumes:
+      - .:/workspace
+    
+    # Preserve host user permissions
+    # Override UID/GID if your host user is not 1000:1000
+    user: "1000:1000"
+    
+    # Interactive terminal
+    stdin_open: true
+    tty: true
+    
+    # Working directory inside container
+    working_dir: /workspace
+    
+    # Environment variables
+    environment:
+      - PYTHONUNBUFFERED=1
+      - JASPER_PROJECT_ROOT=/workspace
+    
+    # Default command (can be overridden)
+    command: ["jasper", "status"]
+
+# Optional: Add a development service with shell access
+  jasper-shell:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: jasper-cli:latest
+    container_name: jasper-shell
+    volumes:
+      - .:/workspace
+    user: "1000:1000"
+    stdin_open: true
+    tty: true
+    working_dir: /workspace
+    environment:
+      - PYTHONUNBUFFERED=1
+      - JASPER_PROJECT_ROOT=/workspace
+    command: ["/bin/bash"]
+    profiles:
+      - dev
